@@ -26,9 +26,9 @@ author:
   avatar           : "IMG_1870.jpg" # filename of avatar image placed in /images/ for the author profile section
   name             : "Pahal Patel"
   pronouns         : # example: "she/her"  
-  bio              : "Senior Year Undergraduate"
+  bio              : "M.S. in AI @ Columbia | Research Assistant, LLM Safety"
   location         : #
-  employer         : "IIT Kanpur"
+  employer         : "Columbia University"
   uri              : # URL
   email            : "pahaldp22@iitk.ac.in" 
 

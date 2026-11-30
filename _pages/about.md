@@ -7,9 +7,9 @@ redirect_from:
 ---
 **Hey there!** 👋
 
-I'm Pahal, a final year undergraduate at IIT Kanpur. I'm majoring in Physics with minors in Machine learning and Literature.
+I'm Pahal, a Master's student in Artificial Intelligence at Columbia University, concentrating in Advanced Computing. I'm currently a research assistant in Dr. Junfeng Yang's lab, where I work on LLM safety and adversarial training.
 
-I'm grateful for opportunities at such a research-oriented institute, where I got the chance to explore various fields including machine learning, deep learning, data science, AI, UI/UX design, competetive coding and core Physics. With three publications in progress, I am confident that my research interests lie in using ML, AI and Statistics to solve real-world problems, particularly at the intersection of technology and engineering. I aim to make meaningful contributions by applying data-driven approaches to solve real-world challenges across diverse domains. 
+Before Columbia, I completed my B.S. in Physics at IIT Kanpur, with minors in Machine Learning and Literature. There, I worked on explainability in graph neural networks, multimodal semantic communication for visual question answering, and privacy evaluation for retrieval-augmented generation (RAG) systems. These projects got me interested in how AI systems behave and fail, and how to make them safer and more reliable.
 
 **Hobbies :** 
 In my free time, I enjoy a variety of activities, including cooking, reading books, meditating and repeatedly cleaning my room to keep it organized.
