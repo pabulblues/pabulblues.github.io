@@ -15,7 +15,7 @@ main:
     url: /Experience/  
 
   - title: "CV"
-    url: "https://github.com/pabulblues/pabulblues.github.io/files/Pahal_Patel_CV.pdf"
+    url: "/files/PahalPatel_Resume_AI.pdf"
 
   - title: "Gallery"
     url: /Gallery/    
