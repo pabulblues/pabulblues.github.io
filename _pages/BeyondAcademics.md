@@ -25,9 +25,3 @@ Taught students from nearby villages of class 8th and 4th maths and science for 
 
 ### Student Guide – IIT Kanpur Counselling Service
 Serving as a student guide involved mentoring first-year students during their transition to college life. Support ranged from academic guidance to helping students adjust socially and emotionally, reinforcing the importance of patience, listening, and consistency.
-
-## Takeaways
-
-These experiences strengthened skills in leadership, collaboration, and communication. They also reinforced the value of trust, responsibility, and respect when working with diverse groups and contributing to a shared goal.
-
-
