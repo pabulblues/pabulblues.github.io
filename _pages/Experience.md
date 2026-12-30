@@ -23,6 +23,9 @@ I worked on a semantic communication framework for visual question answering usi
 
 ## Course Projects
 
+### **[Realism-Driven Red-Teaming – COMS 6975: Language Generation and Summarisation](https://github.com/pabulblues/Realism-Driven-Red-Teaming)**
+I studied whether automated red-teaming can find attacks on language models that are both effective and realistic. I built a pipeline using PPO and RAFT that trains an attacker model on real user requests, raising attack success from 0.97% to 28.3% against GPT-2-Alpaca. I also trained classifiers to measure how closely attacks resemble real user prompts, and found that optimizing directly for their scores leads to reward hacking. This suggests that realistic training data is a more reliable route to realistic attacks than a learned realism reward.
+
 ### **[Privacy in Retrieval-Augmented Generation – CS787: Generative AI](https://github.com/pabulblues/CS787-Course-Project)**
 The project focused on evaluating privacy risks in retrieval-augmented generation systems. A privacy evaluation pipeline was developed to study data leakage and mitigation strategies, and multiple defenses such as PII sanitization, summarization, and prompt engineering were benchmarked. The project also included membership inference audits using S-RAG to analyze privacy–utility trade-offs and implicit privacy risks in practical RAG deployments.
 
