@@ -5,7 +5,14 @@ author_profile: true
 redirect_from:
   - /Experience
 ---
-## Reseach Internships
+## Current Research
+
+### **LLM Unlearning via Adversarial Training – Columbia University**
+*Ongoing · Advised by Prof. Junfeng Yang and Dr. Yaniv Nemcovesky (Postdoc)*
+
+I'm working on making unlearning in large language models more reliable. Unlearning aims to remove specific knowledge from a trained model, but that knowledge can often be recovered through attacks. To address this, I develop adversarial training techniques that make unlearning more robust to knowledge recovery. I also build pipelines that evaluate unlearning methods on how well they forget, how much general capability they retain, and how well they resist attacks. I use these in large-scale fine-tuning experiments to measure how much adversarial training helps.
+
+## Research Internships
 
 ### **[Explainability in Graph Neural Networks for Jet Tagging – IIT Kanpur](/internship-jet-tagging/)** 
 *2026 Annual HEP Conference IITK · [arXiv:2604.25885](https://arxiv.org/abs/2604.25885v1)*

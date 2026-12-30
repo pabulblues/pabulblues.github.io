@@ -10,6 +10,6 @@ Whether you're looking for collaborations, seeking guidance on your academic or 
 
 ---
 
-You can connet with me through my [Email](mailto:pahal198siya@gmail.com) and [LinkedIn](https://www.linkedin.com/in/pahal-patel)
+You can connect with me through my [Email](mailto:pahal198siya@gmail.com) and [LinkedIn](https://www.linkedin.com/in/pahal-patel)
 
 Looking forward to hearing from you! 🤗

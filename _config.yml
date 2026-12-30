@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Pahal Patel"
 title_separator          : "-"
 name                     : &name "Pahal Patel"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Pahal Patel: M.S. in AI student at Columbia University working on LLM safety, unlearning and adversarial robustness."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://pabulblues.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -30,7 +30,7 @@ author:
   location         : #
   employer         : "Columbia University"
   uri              : # URL
-  email            : "pahaldp22@iitk.ac.in" 
+  email            : "pdp2128@columbia.edu" 
 
   # Academic websites
   academia         : # URL
@@ -81,6 +81,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  preprints:
+    title: 'Preprints'
   books:
     title: 'Books'
   manuscripts:
