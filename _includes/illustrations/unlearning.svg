@@ -1,0 +1,18 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="A knowledge network with one fact removed, and an attack bouncing off a shield">
+  <g class="il-line">
+    <path d="M90 90 L160 150 L110 230 M160 150 L240 110 M160 150 L230 210 M240 110 L230 210 M110 230 L230 210"/>
+  </g>
+  <circle class="il-node" cx="90" cy="90" r="16"/>
+  <circle class="il-node" cx="110" cy="230" r="14"/>
+  <circle class="il-node il-node--accent" cx="160" cy="150" r="20"/>
+  <circle class="il-node" cx="230" cy="210" r="16"/>
+  <circle class="il-ghost" cx="240" cy="110" r="18"/>
+  <path class="il-x" d="M230 100 L250 120 M250 100 L230 120"/>
+  <text class="il-label" x="240" y="78" text-anchor="middle">forgotten</text>
+  <path class="il-shield" d="M330 95 L380 112 L380 170 Q380 215 330 238 Q280 215 280 170 L280 112 Z"/>
+  <path class="il-check" d="M308 168 L325 185 L355 150"/>
+  <path class="il-attack" d="M468 80 Q430 110 392 140"/>
+  <path class="il-attack il-attack--back" d="M392 160 Q425 190 462 220"/>
+  <polygon class="il-accent-fill" points="388,136 402,130 398,146"/>
+  <text class="il-label" x="440" y="252" text-anchor="middle">recovery attack</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="Documents with personal details redacted before retrieval, feeding a language model answer">
+  <rect class="il-frame" x="52" y="62" width="110" height="140" rx="8"/>
+  <rect class="il-frame" x="40" y="74" width="110" height="140" rx="8"/>
+  <path class="il-text" d="M56 100 H134 M56 118 H120 M56 154 H134 M56 172 H110 M56 190 H126"/>
+  <rect class="il-redact" x="56" y="130" width="62" height="12" rx="3"/>
+  <rect class="il-redact" x="84" y="94" width="50" height="12" rx="3"/>
+  <text class="il-label il-label--accent" x="95" y="240" text-anchor="middle">PII sanitized</text>
+  <path class="il-arrow" d="M170 140 H220"/><polygon class="il-ink-fill" points="220,132 236,140 220,148"/>
+  <circle class="il-node il-node--soft" cx="268" cy="140" r="26"/>
+  <text class="il-label" x="268" y="190" text-anchor="middle">retriever</text>
+  <path class="il-arrow" d="M300 140 H336"/><polygon class="il-ink-fill" points="336,132 352,140 336,148"/>
+  <rect class="il-box il-box--accent" x="360" y="114" width="84" height="52" rx="12"/>
+  <text class="il-label" x="402" y="145" text-anchor="middle">LLM</text>
+  <path class="il-shield il-shield--small" d="M402 198 L426 206 L426 232 Q426 252 402 262 Q378 252 378 232 L378 206 Z"/>
+  <path class="il-check" d="M392 230 L400 238 L414 222"/>
+  <text class="il-label il-label--leaf" x="402" y="290" text-anchor="middle">2.7× answer quality</text>
+</svg>

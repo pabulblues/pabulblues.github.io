@@ -1,0 +1,36 @@
+# Cards for Beyond the Classroom on the home page.
+# photo: drop a file named <photo>.jpg / .jpeg / .png / .webp into images/beyond/
+#        and it shows up on the card automatically. No file, no photo slot.
+
+- category: Leadership
+  title: Culinary Arts Society Leader – IIT Kanpur
+  photo: culinary
+  text: >-
+    Leading the Culinary Arts Club involved managing a student-run organization from the ground up.
+    The role required coordinating a 20-member team, planning events, handling logistics, and working
+    within budget constraints. Organizing large-scale activities and competitions emphasized teamwork,
+    accountability, and practical decision-making in fast-paced settings.
+
+- category: Community Engagement
+  title: Food Safety and Nutrition Outreach
+  photo: outreach
+  text: >-
+    As part of a Culinary Arts community outreach initiative, we organized a session for children from
+    nearby villages to teach basic food safety and nutrition. The focus was on simple explanations and
+    hands-on learning for the children.
+
+- category: Community Engagement
+  title: Volunteer Tutor - Prayas, IIT Kanpur
+  photo: prayas
+  text: >-
+    Taught students from nearby villages of class 8th and 4th maths and science for a semester through
+    Prayas, which is a student-led initiative of IIT Kanpur focused on providing education to the
+    marginalized children from in and around IIT Kanpur.
+
+- category: Mentorship
+  title: Student Guide – IIT Kanpur Counselling Service
+  photo: student-guide
+  text: >-
+    Serving as a student guide involved mentoring first-year students during their transition to college
+    life. Support ranged from academic guidance to helping students adjust socially and emotionally,
+    reinforcing the importance of patience, listening, and consistency.

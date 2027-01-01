@@ -1,0 +1,19 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="An image and a question sent through a noisy channel to produce an answer, with accuracy rising from 70.4% to 81%">
+  <rect class="il-frame" x="40" y="60" width="110" height="84" rx="8"/>
+  <path class="il-soft-fill" d="M48 136 L82 96 L108 122 L124 106 L142 136 Z"/>
+  <circle class="il-accent-fill" cx="122" cy="82" r="9"/>
+  <rect class="il-box" x="40" y="160" width="110" height="34" rx="17"/>
+  <text class="il-label" x="95" y="182" text-anchor="middle">what happened?</text>
+  <path class="il-wave" d="M170 128 q10 -22 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+  <text class="il-label" x="240" y="96" text-anchor="middle">noisy channel</text>
+  <text class="il-label il-label--accent" x="240" y="168" text-anchor="middle">ViT encoder</text>
+  <polygon class="il-ink-fill" points="312,120 326,128 312,136"/>
+  <rect class="il-box il-box--accent" x="338" y="104" width="104" height="48" rx="24"/>
+  <text class="il-label" x="390" y="133" text-anchor="middle">answer</text>
+  <rect class="il-bar" x="330" y="230" width="36" height="50" rx="4"/>
+  <rect class="il-bar il-bar--accent" x="384" y="214" width="36" height="66" rx="4"/>
+  <text class="il-label" x="348" y="222" text-anchor="middle">70.4%</text>
+  <text class="il-label il-label--accent" x="402" y="206" text-anchor="middle">81%</text>
+  <path class="il-grid" d="M318 280 H436"/>
+  <text class="il-label" x="160" y="262" text-anchor="middle">CNN → ViT</text>
+</svg>

@@ -1,0 +1,87 @@
+# Cards for the Experience carousel on the home page, in display order.
+# illustration: file name in _includes/illustrations/ (without .svg)
+# links: each gets a small button; icon is a Font Awesome class
+
+- category: Current Research
+  title: LLM Unlearning via Adversarial Training
+  meta: Columbia University · Ongoing
+  sub: Advised by Prof. Junfeng Yang and Dr. Yaniv Nemcovesky (Postdoc)
+  illustration: unlearning
+  summary: >-
+    Making unlearning stick: adversarial training so knowledge removed from an LLM
+    can't be recovered by attacks, plus pipelines that score forgetting, retained
+    capability and robustness.
+  links: []
+
+- category: Research Internship
+  title: Explainability in Graph Neural Networks for Jet Tagging
+  meta: IIT Kanpur · 2026 Annual HEP Conference IITK
+  illustration: jet-tagging
+  summary: >-
+    Opened up GNN jet taggers with GNNExplainer, GNNShap and GradCAM, and showed
+    their explanations track known jet-substructure physics.
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2604.25885", icon: "fas fa-file-lines" }
+    - { label: GitHub, url: "https://github.com/pabulblues/Explainability-in-GNN-for-Jet-Tagging", icon: "fab fa-github" }
+
+- category: Research Internship
+  title: Knowledge Distillation in Super-Resolution
+  meta: Brown University
+  illustration: super-resolution
+  summary: >-
+    Paired ESRGAN super-resolution with knowledge distillation so a smaller jet
+    classifier keeps its performance with 25% fewer parameters.
+  links:
+    - { label: GitHub, url: "https://github.com/pabulblues/Super-Resolution-using-Knowledge-Distillation", icon: "fab fa-github" }
+
+- category: Research Internship
+  title: Multi-modal Semantic Communication for VQA
+  meta: Intent Lab, IIT Kanpur
+  illustration: vqa
+  summary: >-
+    Swapped CNN encoders for Vision Transformers in a semantic communication system
+    for visual question answering, lifting accuracy from 70.4% to 81% over noisy channels.
+  links:
+    - { label: GitHub, url: "https://github.com/pabulblues/Semantic_Communication_for_VQA", icon: "fab fa-github" }
+
+- category: Course Project
+  title: Realism-Driven Red-Teaming
+  meta: "COMS 6975: Language Generation and Summarisation"
+  illustration: red-teaming
+  summary: >-
+    Trained attacker models on real user requests with PPO and RAFT, raising attack
+    success from 0.97% to 28.3%, and found that rewarding realism directly leads to
+    reward hacking.
+  links:
+    - { label: GitHub, url: "https://github.com/pabulblues/Realism-Driven-Red-Teaming", icon: "fab fa-github" }
+    - { label: Report, url: "https://github.com/pabulblues/Realism-Driven-Red-Teaming/blob/asr-pilots/Realism_Driven_Red_Teaming.pdf", icon: "fas fa-file-pdf" }
+
+- category: Course Project
+  title: Privacy in Retrieval-Augmented Generation
+  meta: "CS787: Generative AI"
+  illustration: rag-privacy
+  summary: >-
+    Built a pipeline to measure data leakage in RAG systems and benchmarked defenses;
+    PII sanitization stopped retrieval-stage leaks while improving answer quality 2.7×.
+  links:
+    - { label: GitHub, url: "https://github.com/pabulblues/CS787-Course-Project", icon: "fab fa-github" }
+
+- category: Course Project
+  title: Unsupervised Domain Adaptation
+  meta: "CS771: Introduction to Machine Learning"
+  illustration: domain-adaptation
+  summary: >-
+    Studied pseudo-labeling, RandMix and prototype-based alignment for learning under
+    domain shift without labeled target data.
+  links:
+    - { label: GitHub, url: "https://github.com/pabulblues/CS771-Mini-Project-2", icon: "fab fa-github" }
+
+- category: Course Project
+  title: Predictive Modeling and Representation Learning
+  meta: "CS771: Introduction to Machine Learning"
+  illustration: predictive-modeling
+  summary: >-
+    Built binary classifiers on three datasets with n-grams, XGBoost and deep networks,
+    reaching 93–99% accuracy through tuned feature representations.
+  links:
+    - { label: GitHub, url: "https://github.com/pabulblues/CS771-Course-Project", icon: "fab fa-github" }

@@ -1,0 +1,268 @@
+---
+layout: default
+---
+{% include base_path %}
+{% assign author = site.author %}
+{% assign projects = site.data.projects %}
+{% capture contact %}{% include sections/contact.md %}{% endcapture %}
+
+<script>
+  /* Always open at the first screen: don't restore the old scroll spot or jump to a leftover #anchor. */
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  window.scrollTo(0, 0);
+  window.addEventListener('load', function () { window.scrollTo(0, 0); });
+</script>
+<main class="panels" id="top">
+
+  <!-- 1. Hi -->
+  <section class="panel panel--hi" aria-label="Hi">
+    <div class="panel__inner hi">
+      <div class="hi__text">
+        <h1 class="hi__title reveal">Hi! I'm Pahal.</h1>
+        <p class="hi__term reveal" aria-label="AI major, culinary enthusiast"><span class="hi__prompt" aria-hidden="true">&gt;</span><span class="hi__typed" data-phrases="AI major|culinary enthusiast" aria-hidden="true">AI major</span><span class="hi__cursor" aria-hidden="true">_</span></p>
+      </div>
+      <div class="hi__scene reveal">
+        <canvas id="chef" width="72" height="44" role="img" aria-label="Pixel-art chef girl eating cookies from a tray and typing on her laptop"></canvas>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to more about me">
+      <span>Scroll</span>
+      <svg viewBox="0 0 16 24" aria-hidden="true"><rect x="1" y="1" width="14" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle class="scroll-cue__dot" cx="8" cy="7" r="2" fill="currentColor"/></svg>
+    </a>
+  </section>
+
+  <!-- 2. About -->
+  <section class="panel panel--hero" id="about" aria-label="About me">
+    <div class="panel__inner hero">
+      <div class="hero__profile reveal">
+        <img class="hero__avatar" src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}" fetchpriority="high">
+        <p class="hero__name">{{ author.name }}</p>
+        <p class="hero__bio">{{ author.bio }}</p>
+        <ul class="hero__links">
+          <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i>Email</a></li>
+          <li><a href="{{ base_path }}/files/PahalPatel_Resume_AI.pdf"><i class="fas fa-fw fa-file-lines" aria-hidden="true"></i>CV</a></li>
+          <li><a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+          <li><a href="https://instagram.com/{{ author.instagram }}"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i>Instagram</a></li>
+        </ul>
+      </div>
+      <div class="hero__intro page__content reveal">
+        {{ content }}
+      </div>
+      <div class="hero__photos" aria-label="Photos">
+        <figure class="polaroid polaroid--a reveal">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="{{ base_path }}/images/intro/graduation.jpg" alt="Pahal at her IIT Kanpur graduation, holding her degree" width="825" height="1100" loading="eager">
+        </figure>
+        <svg class="doodle doodle--arrow-a reveal" viewBox="0 0 120 90" aria-hidden="true">
+          <path class="doodle__line" d="M6 78 C 20 40, 52 20, 104 24"/>
+          <path class="doodle__line" d="M90 12 L106 24 L90 36"/>
+        </svg>
+        <svg class="doodle doodle--spark reveal" viewBox="0 0 40 40" aria-hidden="true">
+          <path class="doodle__line" d="M20 4 V14 M20 26 V36 M4 20 H14 M26 20 H36 M9 9 L15 15 M25 25 L31 31 M31 9 L25 15 M15 25 L9 31"/>
+        </svg>
+        <figure class="polaroid polaroid--b reveal">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="{{ base_path }}/images/intro/yonsei.jpg" alt="Pahal with the Yonsei University eagle mascot in Seoul" width="825" height="1100" loading="eager">
+        </figure>
+        <svg class="doodle doodle--arrow-b reveal" viewBox="0 0 130 110" aria-hidden="true">
+          <path class="doodle__line" d="M8 12 C 18 60, 60 98, 118 84"/>
+          <path class="doodle__line" d="M103 73 L118 84 L102 95"/>
+        </svg>
+        <svg class="doodle doodle--squiggle reveal" viewBox="0 0 90 24" aria-hidden="true">
+          <path class="doodle__line" d="M3 14 q 7 -12 14 0 t 14 0 t 14 0 t 14 0 t 14 0 t 14 0"/>
+        </svg>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#experience" aria-label="Scroll to Experience">
+      <span>Scroll</span>
+      <svg viewBox="0 0 16 24" aria-hidden="true"><rect x="1" y="1" width="14" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle class="scroll-cue__dot" cx="8" cy="7" r="2" fill="currentColor"/></svg>
+    </a>
+  </section>
+
+  <!-- 2. Experience: a side-scrolling rail of project cards -->
+  <section class="panel panel--rail" id="experience" aria-labelledby="h-experience" style="--n: {{ projects.size }}">
+    <div class="rail__snaps" aria-hidden="true">{% for p in projects %}<span class="rail__snap"></span>{% endfor %}</div>
+
+    <div class="rail__sticky">
+      <div class="panel__inner rail__head">
+        <div>
+          <h2 class="panel__title reveal" id="h-experience">Experience</h2>
+        </div>
+        <div class="rail__nav reveal">
+          <span class="rail__count" aria-live="polite"><b class="rail__now">01</b> / {{ projects.size | prepend: '0' | slice: -2, 2 }}</span>
+          <button class="rail__btn" type="button" data-dir="-1" aria-label="Previous project"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+          <button class="rail__btn" type="button" data-dir="1" aria-label="Next project"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div class="rail__viewport reveal">
+        <ol class="rail__track">
+          {% for p in projects %}
+          <li class="rail__card" aria-label="{{ forloop.index }} of {{ projects.size }}: {{ p.title }}">
+            <figure class="rail__media">
+              {% include illustrations/{{ p.illustration }}.svg %}
+            </figure>
+            <div class="rail__body">
+              <p class="rail__eyebrow">{{ p.category }}</p>
+              <h3 class="rail__title">{{ p.title }}</h3>
+              <p class="rail__meta">{{ p.meta }}{% if p.sub %}<br><span>{{ p.sub }}</span>{% endif %}</p>
+              <p class="rail__summary">{{ p.summary }}</p>
+              {% if p.links.size > 0 %}
+              <p class="rail__links">
+                {% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon }}" aria-hidden="true"></i>{{ l.label }}</a>{% endfor %}
+              </p>
+              {% endif %}
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+
+      <div class="rail__dots" aria-hidden="true">{% for p in projects %}<span></span>{% endfor %}</div>
+    </div>
+  </section>
+
+  <!-- 3. Beyond the Classroom -->
+  <section class="panel" id="beyond-academics" aria-labelledby="h-beyond">
+    <div class="panel__inner page__content">
+      <h2 class="panel__title reveal" id="h-beyond">Beyond the Classroom</h2>
+      <p class="panel__lead reveal">This page highlights experiences outside of coursework and technical research that have shaped how I work with people, take responsibility, and lead teams. These roles have helped me develop communication, organization, and empathy alongside my academic work.</p>
+      <div class="cards cards--4">
+        {% for b in site.data.beyond %}
+          {% capture photo_prefix %}/images/beyond/{{ b.photo }}.{% endcapture %}
+          {% assign photo = site.static_files | where_exp: "f", "f.path contains photo_prefix" | first %}
+          <article class="card card--photo reveal{% unless photo %} card--nophoto{% endunless %}">
+            {% if photo %}
+              <div class="card__photo"><img src="{{ base_path }}{{ photo.path }}" alt="{{ b.title }}" loading="lazy"></div>
+            {% endif %}
+            <div class="card__body">
+              <p class="card__eyebrow">{{ b.category }}</p>
+              <h3>{{ b.title }}</h3>
+              <p>{{ b.text }}</p>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Get in Touch -->
+  <section class="panel panel--contact" id="contact" aria-labelledby="h-contact">
+    <div class="panel__inner page__content">
+      <h2 class="panel__title reveal" id="h-contact">Get in Touch ✨</h2>
+      <div class="contact reveal">{{ contact | markdownify }}</div>
+    </div>
+  </section>
+
+</main>
+
+<script src="{{ base_path }}/assets/js/hero.js" defer></script>
+<script>
+  /* Fade each panel's pieces in as the panel arrives, Apple-style. */
+  (function () {
+    var panels = document.querySelectorAll('.panel');
+    if (!('IntersectionObserver' in window)) {
+      panels.forEach(function (p) { p.classList.add('is-in'); });
+      return;
+    }
+    panels.forEach(function (panel) {
+      panel.querySelectorAll('.reveal').forEach(function (el, i) { el.style.setProperty('--i', i); });
+    });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('is-in'); });
+    }, { threshold: 0, rootMargin: '0px 0px -25% 0px' });
+    panels.forEach(function (p) { io.observe(p); });
+  })();
+
+  /* Experience rail: scrolling down slides the cards sideways (pinned mode on large screens);
+     on phones or with reduced motion it becomes a swipeable row. Either way the neighbours
+     show as dim silhouettes and sharpen as they reach the centre. */
+  (function () {
+    var section = document.querySelector('.panel--rail');
+    if (!section) return;
+    var viewport = section.querySelector('.rail__viewport');
+    var track = section.querySelector('.rail__track');
+    var cards = Array.prototype.slice.call(section.querySelectorAll('.rail__card'));
+    var dots = section.querySelectorAll('.rail__dots span');
+    var now = section.querySelector('.rail__now');
+    var n = cards.length;
+    var wide = window.matchMedia('(min-width: 900px) and (min-height: 600px)');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var pinned = false, pos = 0, ticking = false;
+
+    function step() {
+      if (n < 2) return 1;
+      return cards[1].offsetLeft - cards[0].offsetLeft;
+    }
+
+    function mode() {
+      pinned = wide.matches && !still.matches;
+      section.classList.toggle('rail--pinned', pinned);
+      section.classList.toggle('rail--swipe', !pinned);
+      track.style.transform = '';
+      update();
+    }
+
+    function currentPos() {
+      if (pinned) {
+        var top = section.getBoundingClientRect().top;
+        var span = section.offsetHeight - window.innerHeight;
+        var p = span > 0 ? Math.min(Math.max(-top / span, 0), 1) : 0;
+        return p * (n - 1);
+      }
+      return viewport.scrollLeft / step();
+    }
+
+    function paint() {
+      ticking = false;
+      pos = currentPos();
+      if (pinned) {
+        var centre = (viewport.clientWidth - cards[0].offsetWidth) / 2;
+        track.style.transform = 'translate3d(' + (centre - pos * step()) + 'px,0,0)';
+      }
+      cards.forEach(function (c, i) {
+        var d = Math.min(Math.abs(i - pos), 1.4);
+        c.style.setProperty('--d', d.toFixed(3));
+        c.classList.toggle('is-current', d < 0.5);
+      });
+      var k = Math.round(pos);
+      dots.forEach(function (dot, i) { dot.classList.toggle('on', i === k); });
+      if (now) now.textContent = (k + 1 < 10 ? '0' : '') + (k + 1);
+    }
+
+    function update() {
+      if (!ticking) { ticking = true; requestAnimationFrame(paint); }
+    }
+
+    function go(k) {
+      k = Math.min(Math.max(k, 0), n - 1);
+      if (pinned) {
+        var top = section.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: top + k * window.innerHeight, behavior: still.matches ? 'auto' : 'smooth' });
+      } else {
+        viewport.scrollTo({ left: k * step(), behavior: still.matches ? 'auto' : 'smooth' });
+      }
+    }
+
+    section.querySelectorAll('.rail__btn').forEach(function (b) {
+      b.addEventListener('click', function () { go(Math.round(pos) + Number(b.dataset.dir)); });
+    });
+    cards.forEach(function (c, i) {
+      c.addEventListener('click', function (e) {
+        if (!c.classList.contains('is-current')) { e.preventDefault(); go(i); }
+      });
+    });
+    viewport.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(Math.round(pos) + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(Math.round(pos) - 1); }
+    });
+
+    window.addEventListener('scroll', update, { passive: true });
+    viewport.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', mode);
+    if (wide.addEventListener) { wide.addEventListener('change', mode); still.addEventListener('change', mode); }
+    mode();
+  })();
+</script>

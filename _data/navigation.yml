@@ -7,24 +7,24 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
-main:
+main: []
   # - title: "Publications"
   #   url: /publications/
 
-  - title: "Experience"
-    url: /Experience/  
+  # - title: "Experience"
+  # url: /#experience
 
-  - title: "CV"
-    url: "/files/PahalPatel_Resume_AI.pdf"
+  # - title: "CV"
+  # url: "/files/PahalPatel_Resume_AI.pdf"
 
-  - title: "Gallery"
-    url: /Gallery/    
+  # - title: "Gallery"
+  #   url: /Gallery/
     
-  - title: "Beyond Academics"
-    url: /BeyondAcademics/
+  # - title: "Beyond Academics"
+  # url: /#beyond-academics
         
-  - title: "Contact"
-    url: /contact/
+  # - title: "Contact"
+  # url: /#contact
     
   # - title: "CV"
   #   url: /cv-json/

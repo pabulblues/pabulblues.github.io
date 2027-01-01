@@ -1,0 +1,16 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="Three datasets with classifier accuracies of 97.13%, 98.77% and 93.05%">
+  <path class="il-grid" d="M60 260 H430"/>
+  <g class="il-gridlines">
+    <path d="M60 60 H430 M60 110 H430 M60 160 H430 M60 210 H430"/>
+  </g>
+  <rect class="il-bar il-bar--accent" x="100" y="66" width="64" height="194" rx="6"/>
+  <rect class="il-bar il-bar--accent" x="212" y="62" width="64" height="198" rx="6"/>
+  <rect class="il-bar il-bar--accent" x="324" y="74" width="64" height="186" rx="6"/>
+  <text class="il-label il-label--accent" x="132" y="56" text-anchor="middle">97.13%</text>
+  <text class="il-label il-label--accent" x="244" y="52" text-anchor="middle">98.77%</text>
+  <text class="il-label il-label--accent" x="356" y="64" text-anchor="middle">93.05%</text>
+  <text class="il-label" x="132" y="286" text-anchor="middle">dataset 1</text>
+  <text class="il-label" x="244" y="286" text-anchor="middle">dataset 2</text>
+  <text class="il-label" x="356" y="286" text-anchor="middle">dataset 3</text>
+  <text class="il-label" x="245" y="312" text-anchor="middle">n-grams · XGBoost · deep nets</text>
+</svg>

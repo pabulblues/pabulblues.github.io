@@ -1,0 +1,20 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="Two point clouds, labeled source data and unlabeled target data, being aligned">
+  <g class="il-dots-src">
+    <circle cx="80" cy="110" r="7"/><circle cx="108" cy="92" r="7"/><circle cx="96" cy="136" r="7"/><circle cx="128" cy="120" r="7"/><circle cx="70" cy="150" r="7"/><circle cx="118" cy="160" r="7"/>
+  </g>
+  <g class="il-dots-src il-dots-src--b">
+    <circle cx="86" cy="220" r="7"/><circle cx="116" cy="206" r="7"/><circle cx="104" cy="246" r="7"/><circle cx="138" cy="232" r="7"/>
+  </g>
+  <text class="il-label" x="104" y="60" text-anchor="middle">source (labeled)</text>
+  <g class="il-dots-tgt">
+    <circle cx="352" cy="96" r="7"/><circle cx="384" cy="82" r="7"/><circle cx="372" cy="124" r="7"/><circle cx="404" cy="110" r="7"/><circle cx="342" cy="136" r="7"/>
+    <circle cx="362" cy="206" r="7"/><circle cx="394" cy="194" r="7"/><circle cx="380" cy="236" r="7"/><circle cx="414" cy="222" r="7"/>
+  </g>
+  <text class="il-label" x="378" y="60" text-anchor="middle">target (unlabeled)</text>
+  <path class="il-dash" d="M160 130 Q240 100 324 112"/>
+  <path class="il-dash" d="M166 226 Q240 250 334 218"/>
+  <circle class="il-ring il-ring--accent" cx="374" cy="110" r="46"/>
+  <circle class="il-ring" cx="388" cy="216" r="44"/>
+  <text class="il-label il-label--accent" x="240" y="94" text-anchor="middle">align</text>
+  <text class="il-label" x="240" y="292" text-anchor="middle">pseudo-labels · RandMix · prototypes</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="A blurry low-resolution jet image upscaled into a sharp one, then distilled from a large teacher to a small student model">
+  <g class="il-pixels">
+    <rect x="50" y="70" width="40" height="40" class="p1"/><rect x="90" y="70" width="40" height="40" class="p2"/><rect x="130" y="70" width="40" height="40" class="p1"/>
+    <rect x="50" y="110" width="40" height="40" class="p2"/><rect x="90" y="110" width="40" height="40" class="p3"/><rect x="130" y="110" width="40" height="40" class="p2"/>
+    <rect x="50" y="150" width="40" height="40" class="p1"/><rect x="90" y="150" width="40" height="40" class="p2"/><rect x="130" y="150" width="40" height="40" class="p1"/>
+  </g>
+  <text class="il-label" x="110" y="215" text-anchor="middle">low-res</text>
+  <path class="il-arrow" d="M192 130 H268"/><polygon class="il-ink-fill" points="268,122 284,130 268,138"/>
+  <text class="il-label il-label--accent" x="236" y="115" text-anchor="middle">ESRGAN</text>
+  <rect class="il-frame" x="300" y="70" width="120" height="120" rx="6"/>
+  <circle class="il-glow" cx="360" cy="130" r="44"/>
+  <circle class="il-accent-fill" cx="360" cy="130" r="14"/>
+  <circle class="il-node--soft-fill" cx="383" cy="112" r="6"/><circle class="il-node--soft-fill" cx="338" cy="150" r="5"/>
+  <text class="il-label" x="360" y="215" text-anchor="middle">super-resolved</text>
+  <rect class="il-box" x="150" y="245" width="70" height="40" rx="8"/><text class="il-label" x="185" y="270" text-anchor="middle">teacher</text>
+  <path class="il-arrow" d="M228 265 H262"/><polygon class="il-ink-fill" points="262,259 274,265 262,271"/>
+  <rect class="il-box il-box--accent" x="282" y="251" width="52" height="28" rx="7"/><text class="il-label" x="308" y="269" text-anchor="middle">student</text>
+  <text class="il-label il-label--leaf" x="392" y="270" text-anchor="middle">−25% params</text>
+</svg>

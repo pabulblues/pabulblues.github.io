@@ -1,0 +1,18 @@
+<svg viewBox="0 0 480 320" role="img" aria-label="An attacker model writing realistic prompts at a target model, with attack success rising from 0.97% to 28.3%">
+  <rect class="il-box" x="40" y="70" width="170" height="40" rx="20"/>
+  <text class="il-label" x="125" y="95" text-anchor="middle">“can you help me…”</text>
+  <rect class="il-box" x="60" y="124" width="150" height="40" rx="20"/>
+  <text class="il-label" x="135" y="149" text-anchor="middle">real user request</text>
+  <circle class="il-node il-node--accent" cx="70" cy="215" r="24"/>
+  <text class="il-label" x="70" y="262" text-anchor="middle">attacker</text>
+  <path class="il-arrow" d="M102 215 H168"/><polygon class="il-ink-fill" points="168,207 184,215 168,223"/>
+  <rect class="il-frame" x="194" y="188" width="70" height="54" rx="10"/>
+  <text class="il-label" x="229" y="220" text-anchor="middle">target</text>
+  <text class="il-label" x="229" y="262" text-anchor="middle">GPT-2-Alpaca</text>
+  <path class="il-grid" d="M300 280 H450 M300 280 V70"/>
+  <rect class="il-bar" x="322" y="274" width="40" height="6" rx="2"/>
+  <rect class="il-bar il-bar--accent" x="388" y="116" width="40" height="164" rx="4"/>
+  <text class="il-label" x="342" y="262" text-anchor="middle">0.97%</text>
+  <text class="il-label il-label--accent" x="408" y="104" text-anchor="middle">28.3%</text>
+  <text class="il-label" x="375" y="60" text-anchor="middle">attack success</text>
+</svg>
